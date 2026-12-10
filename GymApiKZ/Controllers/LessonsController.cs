@@ -120,7 +120,7 @@ public class LessonsController : ControllerBase
             if (lesson == null)
             {
                 return NotFound(new { message = "Nincs ilyen ora", result = lesson });
-            }
+            }   
 
             _context.Lessons.Remove(lesson);
             await _context.SaveChangesAsync();
